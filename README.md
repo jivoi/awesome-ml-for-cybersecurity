@@ -204,6 +204,7 @@ by Intellectual Analysis of System Journals (RUS)](http://cyberrus.com/wp-conten
 * [Convolutional neural network for analyzing pentest screenshots](https://github.com/BishopFox/eyeballer)
 * [Big Data and Data Science for Security and Fraud Detection](http://www.kdnuggets.com/2015/12/big-data-science-security-fraud-detection.html)
 * [StringSifter - a machine learning tool that ranks strings based on their relevance for malware analysis](https://github.com/fireeye/stringsifter)
+* [FIRST EPSS MCP](https://github.com/theluckystrike/first-epss-exploit-prediction-mcp) - Model Context Protocol server for FIRST.org EPSS machine-learning exploit prediction scores, batch CVE triage, and 30-day probability history.
 
 ## License
 
