@@ -13,6 +13,7 @@ A curated list of amazingly awesome tools and resources related to the use of ma
  - [Tutorials](#-tutorials)
  - [Courses](#-courses)
  - [Miscellaneous](#-miscellaneous)
+* [OLEG x402 Audit Tools](https://x402.fored.id/) - Remote x402 v2.18 Base USDC MCP server (`io.github.foredstudio/oleg-x402-tools`) offering 89 pay-per-call security & DevSecOps audit APIs and 173 MCP tools (DNS/TLS, HTTP headers, OpenAPI, Solidity, Docker/K8s, IAM, supply-chain).
 
 ## [↑](#table-of-contents) Contributing
 
